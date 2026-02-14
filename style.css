@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+.password-container{
+    background-color: rgb(255, 193, 203);
+    padding: 35px;
+    border-radius: 6px;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 7px 1px black;
+}
+   
+.input-container {
+    display: flex;
+    border: solid 3px black;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 5px;
+    align-items: center;
+}
+
+.input {
+    border: none;
+    background-color: transparent;
+    outline: none;
+    font-size: 20px;
+    letter-spacing: 4px;
+}
+    
+.fa-copy {
+    opacity: .3;
+    cursor: pointer;
+}
+
+.fa-copy:hover {
+    opacity: .8;
+}
+
+.btn {
+    background-color: black;
+    margin: 10px 0;
+    border-radius: 5px;
+    padding: 15px;
+    font-size: 20px;
+    color: white;
+    border: none;
+}
+
+.btn:hover {
+    background-color: green;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.alert-container {
+    display: flex;
+    position: fixed;
+    background-color: rgb(102, 247, 102);
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px;
+    width: 300px;
+    bottom: 20px;
+    right: 10px;
+    transition: 0.9s;
+    visibility: hidden;
+
+}
+
+.alert-container.active {
+  visibility: visible;
+}
